@@ -1,0 +1,55 @@
+*{
+    padding: 0 ; 
+    margin : 0 ; 
+    box-sizing: border-box;
+}
+.main{
+    padding: 20px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:20px; 
+}
+h1 {
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.dice {
+    font-size: 5em;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rollBtn {
+    background-color: rgb(2, 0, 3);
+    padding: 10px 15px; 
+    border-radius: 20px;
+    border : 1px solid rgb(57, 76, 163); 
+    color: white;
+
+}
+ 
+
+h3{
+    margin-bottom: 10px;
+}
+
+
+
+
+@media screen and ( min-width : 600px){
+    h1 {
+        font-size: 3em;
+    }
+
+    .main{
+        gap:50px; 
+    }
+
+    .result {
+        margin-bottom: 5px;
+        font-size: 1.2em;
+    }
+}
